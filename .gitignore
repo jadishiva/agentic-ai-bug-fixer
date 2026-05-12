@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+logs/
+academic/
+*.docx
+*.pdf
+*.pptx
+~$*
+venv/
+node_modules/
+.streamlit/secrets.toml
